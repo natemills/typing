@@ -1,0 +1,40 @@
+{
+  "unit": "Home row",
+  "lessons": [
+    {
+      "id": "home-1",
+      "title": "F and J",
+      "newKeys": ["f", "j"],
+      "goalAccuracy": 90,
+      "text": "fff jjj fff jjj fj fj jf jf ffj jjf fjf jfj fj jf fff jjj"
+    },
+    {
+      "id": "home-2",
+      "title": "D and K",
+      "newKeys": ["d", "k"],
+      "goalAccuracy": 90,
+      "text": "ddd kkk dk kd dkd kdk fd jk dfd kjk fdk jkd dk fj kd jf"
+    },
+    {
+      "id": "home-3",
+      "title": "S and L",
+      "newKeys": ["s", "l"],
+      "goalAccuracy": 90,
+      "text": "sss lll sl ls sls lsl sd lk sdf lkj fds jkl sl dk fj ls"
+    },
+    {
+      "id": "home-4",
+      "title": "A and semicolon",
+      "newKeys": ["a", ";"],
+      "goalAccuracy": 90,
+      "text": "aaa ;;; a; ;a asdf jkl; fdsa ;lkj a;sl dkfj asdf jkl;"
+    },
+    {
+      "id": "home-5",
+      "title": "Home row words",
+      "newKeys": [],
+      "goalAccuracy": 90,
+      "text": "a lad; a sad lad; dad asks; all fall; a flask; salad; dad falls; ask dad"
+    }
+  ]
+}
