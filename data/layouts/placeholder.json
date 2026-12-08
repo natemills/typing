@@ -1,0 +1,79 @@
+{
+  "id": "placeholder",
+  "name": "Placeholder (standard touch typing)",
+  "note": "Temporary layout until the district's finger-family chart is added. Copy this file, rename it, and edit names, colors and keys.",
+  "families": [
+    {
+      "id": "left-pinky",
+      "name": "Left pinky",
+      "hand": "left",
+      "finger": "pinky",
+      "color": "#c9b6f2",
+      "keys": ["`", "1", "q", "a", "z", "Tab", "CapsLock", "ShiftLeft"]
+    },
+    {
+      "id": "left-ring",
+      "name": "Left ring",
+      "hand": "left",
+      "finger": "ring",
+      "color": "#a9d3f5",
+      "keys": ["2", "w", "s", "x"]
+    },
+    {
+      "id": "left-middle",
+      "name": "Left middle",
+      "hand": "left",
+      "finger": "middle",
+      "color": "#b5e3b0",
+      "keys": ["3", "e", "d", "c"]
+    },
+    {
+      "id": "left-index",
+      "name": "Left pointer",
+      "hand": "left",
+      "finger": "index",
+      "color": "#ffd59a",
+      "keys": ["4", "5", "r", "t", "f", "g", "v", "b"]
+    },
+    {
+      "id": "right-index",
+      "name": "Right pointer",
+      "hand": "right",
+      "finger": "index",
+      "color": "#ffd59a",
+      "keys": ["6", "7", "y", "u", "h", "j", "n", "m"]
+    },
+    {
+      "id": "right-middle",
+      "name": "Right middle",
+      "hand": "right",
+      "finger": "middle",
+      "color": "#b5e3b0",
+      "keys": ["8", "i", "k", ","]
+    },
+    {
+      "id": "right-ring",
+      "name": "Right ring",
+      "hand": "right",
+      "finger": "ring",
+      "color": "#a9d3f5",
+      "keys": ["9", "o", "l", "."]
+    },
+    {
+      "id": "right-pinky",
+      "name": "Right pinky",
+      "hand": "right",
+      "finger": "pinky",
+      "color": "#c9b6f2",
+      "keys": ["0", "-", "=", "p", "[", "]", "\\", ";", "'", "/", "Backspace", "Enter", "ShiftRight"]
+    },
+    {
+      "id": "thumbs",
+      "name": "Thumbs",
+      "hand": "both",
+      "finger": "thumb",
+      "color": "#e2e2e2",
+      "keys": ["Space"]
+    }
+  ]
+}
